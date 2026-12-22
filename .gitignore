@@ -1,0 +1,19 @@
+# Local face enrollment data (never commit personal images)
+known_faces/
+
+# Model weights
+models/*.onnx
+models/*.pt
+models/*.dat
+
+# Media files
+*.jpg
+*.jpeg
+*.png
+*.mp4
+
+# Python environment and cache
+__pycache__/
+*.py[cod]
+venv/
+.env
