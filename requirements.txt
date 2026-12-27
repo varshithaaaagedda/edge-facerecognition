@@ -1,5 +1,6 @@
 # Core local CPU / laptop webcam dependencies
-opencv-python>=4.8
+# Pin OpenCV <5 because OpenCV 5 removed cv2.CascadeClassifier and bundled Haar cascades
+opencv-python>=4.8,<5
 numpy>=1.24
 
 # Optional lightweight face detection / embedding extras (install only if needed):
