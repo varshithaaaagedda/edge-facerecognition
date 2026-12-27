@@ -1,2 +1,10 @@
-opencv-python
-numpy
+# Core local CPU / laptop webcam dependencies
+opencv-python>=4.8
+numpy>=1.24
+
+# Optional lightweight face detection / embedding extras (install only if needed):
+# mediapipe>=0.10      # Lightweight CPU face detection and landmarks
+# onnxruntime>=1.17    # CPU runtime for optional ONNX models placed in models/
+# insightface>=0.7     # Higher-accuracy ArcFace embeddings (needs onnxruntime; may require C++ build tools on Windows)
+#
+# Note: Heavy GPU-only packages (e.g., onnxruntime-gpu, CUDA PyTorch) are intentionally excluded.

@@ -1,19 +1,44 @@
-# Local face enrollment data (never commit personal images)
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local face enrollment crops and embeddings (never commit personal data)
+data/known_faces/
+data/embeddings/
+data/*.npy
+data/*.npz
+data/*.pkl
 known_faces/
 
-# Model weights
+# Event logs
+logs/
+*.jsonl
+
+# Local model weights (keep only models/.gitkeep in Git)
 models/*.onnx
 models/*.pt
+models/*.pth
 models/*.dat
+models/*.bin
+models/*.tflite
 
-# Media files
+# Images and test video recordings
 *.jpg
 *.jpeg
 *.png
 *.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
 
-# Python environment and cache
-__pycache__/
-*.py[cod]
-venv/
+# Environment variables and OS artifacts
 .env
+.DS_Store
+Thumbs.db
