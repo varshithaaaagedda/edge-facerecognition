@@ -172,6 +172,16 @@ Run these checks right after installing `requirements.txt` to verify your setup 
    python -c "import sys; sys.path.insert(0, 'src'); from events import read_events; print(read_events('logs/events.jsonl')[-5:])"
    ```
 
+## Event Logging (JSONL)
+
+Running either `src/edges.py` or `src/face_lab.py` with `--log-events` writes structured events to `logs/events.jsonl` (gitignored).
+
+Example `face_recognize` output:
+
+```json
+{"timestamp":"2026-12-31T05:42:10.702308+00:00","frame_id":1407,"mode":"face_recognize","detections":[{"label":"person_1","score":0.6456,"bbox":[403,138,220,220]}]}
+```
+
 ## How This Mirrors the DiaB Vision Pipeline
 
 This laptop sandbox mirrors the perception side of the DiaB vision pipeline without any flight-control or action coupling:
